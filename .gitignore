@@ -1,2 +1,4 @@
 data/
-docker/
+# Variables de entorno (contienen contraseñas)
+.env
+!.env.example
