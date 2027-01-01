@@ -2,3 +2,10 @@ data/
 # Variables de entorno (contienen contraseñas)
 .env
 !.env.example
+
+# Entorno virtual de Python
+.venv/
+
+# Archivos generados por Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
